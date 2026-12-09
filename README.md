@@ -1,6 +1,6 @@
 # PS-12: Industrial Energy Optimisation & Anomaly Detection
 
-A CPU-efficient Python & Streamlit platform for steel-plant energy demand forecasting, multivariate anomaly detection with plain-English explanations, Time-of-Day (ToD) MILP schedule optimization, multilingual support (**English**, **हिंदी**, **తెలుగు**), and a separated FastAPI Smart-Meter API.
+A CPU-efficient Python & Streamlit platform for steel-plant energy demand forecasting, multivariate anomaly detection with plain-English explanations, Time-of-Day (ToD) MILP schedule optimization, multilingual support (**English**, **हिंदी**, **తెలుగు**), and a separated FastAPI Smart-Meter API..
 
 ## Project Structure
 
